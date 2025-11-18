@@ -1,0 +1,13 @@
+@import 'bootstrap/dist/css/bootstrap.css';
+
+/* 2. Import Tailwind Base, Components, dan Utilities (Ini sudah benar) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Theme (Syntax Tailwind) */
+/* Aturan @theme ini akan diproses oleh plugin Tailwind CSS */
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
